@@ -92,7 +92,7 @@ procedures
             care\_site for the patient. It is probably not applicable in
             this table, but could be for a default provider/clinic.
 
-    -   -   Etl.stage\_provider. This is used to create the individual
+    -   Etl.stage\_provider. This is used to create the individual
         providers in the dataset.
 
         -   provider\_source\_value – a unique identifier for

@@ -4,7 +4,7 @@ CPT4 codes may map into Observation, Procedures, Measurements or Drugs.
 
 While these codes may be thought of having a default definition ( ICD9 = Condition or CPT4 = procedure ), all the matching concepts must be addressed.  If a specific code does not match a defined concept, then the record must be created in the default table with a concept_id of 0.  If the code gets mapped later by the vocabulary team, all current unmapped concepts may be updated easily.  As the source code value is kept with the record, specific unmapped resources may still be used referencing this source value.
 
-Another factor to consider are the [[ETL conventions| https://pedsnetinfo.files.wordpress.com/2015/05/pedsnet_cdm_v2_omopv5_etl_conventions1.pdf ]] used by PEDSnet PCORI project and the suggestions by [[OMOP|http://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:data_etl]].  They provide some good opinions on the conversion and would be useful if CHoA joins PEDSnet.  
+Another factor to consider are the [[ETL conventions| https://pedsnetinfo.files.wordpress.com/2015/05/pedsnet_cdm_v2_omopv5_etl_conventions1.pdf ]] used by PEDSnet PCORI project and the suggestions by [[OMOP|http://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:data_etl]].  They provide some good opinions on the conversion and would be useful if involved with PEDSnet.  
 
 One issue that must be taken into consideration is to make sure the unmapped concepts get mapped to the default table with the concept_id of 0.  Ensuring that all codes get mapped usually results in multiple passes over the dataset.  
 

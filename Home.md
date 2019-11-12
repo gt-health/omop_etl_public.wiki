@@ -8,4 +8,4 @@ Here is as close as the documentation gets to a step-by-step description:
 
 [[Description of the generic_OMOP_mapping scripts|Description of the generic_OMOP_mapping scripts]] 
 
-[[how to run procedures to load data from stage to OMOP|How to run procedures to load data from stage to OMOP]]
+
